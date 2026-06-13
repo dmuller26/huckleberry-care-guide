@@ -1,0 +1,76 @@
+# {child_name} — Care Guide
+
+*Based on {window_days} days of tracked data ({start_date} → {end_date}).*
+*All times are {timezone}.*
+
+---
+
+## Daily Rhythm
+
+| | Typical | Range (middle 50%) |
+|---|---|---|
+| Wake-up | **{median_wake_time}** | {wake_time_iqr} |
+| First nap start | {median_nap_start} | {nap_start_iqr} |
+| Bedtime | **{median_bedtime}** | {bedtime_iqr} |
+
+- **Naps per day:** ~{avg_naps_per_day}
+- **Typical nap length:** ~{avg_nap_duration_min} minutes
+- **Overnight sleep:** ~{avg_night_sleep_hours} hours
+
+> Use these as defaults, not rules. Watch {child_name}'s sleepy cues — eye rubbing, ear pulling, fussiness — and adjust.
+
+---
+
+## Feeding
+
+### Bottles
+- **Per day:** ~{avg_bottles_per_day} bottles, totaling ~{avg_oz_per_day} oz
+- **Typical bottle:** ~{avg_oz_per_bottle} oz
+- **Bottle times tend to fall between:** {bottle_time_iqr}
+
+### Solids
+- **Meals per day:** ~{avg_solid_meals_per_day}
+- **Solid meal times tend to fall between:** {solid_time_iqr}
+
+### Foods we've introduced (most → least frequent)
+{top_foods_lines}
+
+### Feeding rules of thumb
+- No solids within ~90 minutes after a bottle (keeps appetite up).
+- No solids within ~60 minutes before a bottle.
+- If it's been 3+ hours since the last bottle and {child_name} isn't asleep, offer one.
+
+---
+
+## Diapers
+
+- **Average:** ~{diaper_avg_per_day} diaper changes per day
+- **Breakdown:** {diaper_modes}
+- **Poo cadence:** typically every ~{avg_hours_between_poos} hours; longest gap in the last {window_days} days was {max_hours_between_poos} hours.
+
+> If it's been 3+ days without a poo, flag it to a parent and offer fiber-rich foods (prunes, pears, oatmeal, peas).
+
+---
+
+## Logging (please use the Huckleberry app)
+
+Everything above comes from the Huckleberry app. Please log in real time:
+- Every bottle (oz)
+- Every solids meal (what was eaten, plus any reactions)
+- Every diaper change (pee / poo / both)
+- Nap start and end (use the sleep timer)
+
+A parent gets an automated morning summary based on these logs, so accuracy matters.
+
+---
+
+## What to flag immediately
+- Refusing 2+ bottles in a row
+- Fever, unusual rash, or any reaction to a food
+- 3+ days without a poo
+- Any fall or head bump
+- Anything that just feels off
+
+---
+
+*Data window: {sleep_count} sleep events, {bottles_count} bottles, {solids_count} solids logs, {diapers_count} diaper changes.*

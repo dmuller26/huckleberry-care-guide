@@ -1,0 +1,10 @@
+# This project's direct runtime dependencies.
+aiohttp
+certifi
+python-dotenv
+
+# The Huckleberry data client is installed separately (see README → Setup, step 2).
+# It brings its own dependencies (aiohttp, google-cloud-firestore, pydantic). Install ONE:
+#   pip install huckleberry-api          # simplest; requires Python 3.14+
+#   …or clone https://github.com/Woyken/py-huckleberry-api and set
+#     HUCKLEBERRY_API_PATH=/abs/path/to/py-huckleberry-api/src
